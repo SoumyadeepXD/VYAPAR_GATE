@@ -1,0 +1,68 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Product {
+  id              String   @id @default(uuid())
+  sku             String   @unique
+  name            String
+  description     String
+  pricePaise      Int
+  currency        String   @default("INR")
+  stock           Int
+  maxQtyPerOrder  Int
+  policiesJson    String
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Order {
+  id              String   @id @default(uuid())
+  intentId        String   @unique
+  sessionId       String
+  buyerAgentId    String
+  razorpayOrderId String
+  amountPaise     Int
+  currency        String   @default("INR")
+  status          String   // PENDING, CREATED, HELD, FAILED, COMPLETED
+  receipt         String
+  itemsJson       String
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model CheckoutIntent {
+  id           String   @id @default(uuid())
+  intentId     String   @unique
+  sessionId    String
+  buyerAgentId String
+  budgetPaise  Int
+  status       String
+  payloadJson  String
+  createdAt    DateTime @default(now())
+}
+
+model AuditLog {
+  id           String   @id @default(uuid())
+  decisionId   String?
+  sessionId    String
+  agent        String
+  action       String
+  status       String
+  result       String?
+  reason       String?
+  amountPaise  Int
+  metadataJson String?
+  timestamp    DateTime @default(now())
+}
+
+model DemoState {
+  id          String   @id @default("default")
+  failureMode Boolean  @default(false)
+  updatedAt   DateTime @updatedAt
+}

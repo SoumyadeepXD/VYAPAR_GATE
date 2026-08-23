@@ -1,0 +1,132 @@
+[
+  {
+    "sku": "SKU-001",
+    "name": "Blue cotton kurta",
+    "description": "Breathable indigo blue cotton kurta crafted for everyday comfort and festive look",
+    "price_paise": 129900,
+    "currency": "INR",
+    "stock": 42,
+    "max_qty_per_order": 5,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 7
+    }
+  },
+  {
+    "sku": "SKU-002",
+    "name": "White canvas sneakers",
+    "description": "Classic low-top white canvas sneakers with lightweight cushioned soles",
+    "price_paise": 249900,
+    "currency": "INR",
+    "stock": 30,
+    "max_qty_per_order": 3,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 7
+    }
+  },
+  {
+    "sku": "SKU-003",
+    "name": "Waterproof travel backpack",
+    "description": "Durable 30L laptop backpack with anti-theft zipper and USB charging port",
+    "price_paise": 189900,
+    "currency": "INR",
+    "stock": 25,
+    "max_qty_per_order": 4,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 14
+    }
+  },
+  {
+    "sku": "SKU-004",
+    "name": "Wireless noise-canceling headphones",
+    "description": "Over-ear Bluetooth headphones featuring active noise cancellation and 40h battery life",
+    "price_paise": 299900,
+    "currency": "INR",
+    "stock": 15,
+    "max_qty_per_order": 2,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 10
+    }
+  },
+  {
+    "sku": "SKU-005",
+    "name": "Oversized graphic t-shirt",
+    "description": "100% combed cotton heavy-gauge graphic tee with relaxed streetwear fit",
+    "price_paise": 59900,
+    "currency": "INR",
+    "stock": 60,
+    "max_qty_per_order": 10,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 7
+    }
+  },
+  {
+    "sku": "SKU-006",
+    "name": "Slim fit denim jeans",
+    "description": "Stretch denim indigo jeans with reinforced stitching and vintage wash finish",
+    "price_paise": 179900,
+    "currency": "INR",
+    "stock": 35,
+    "max_qty_per_order": 5,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 7
+    }
+  },
+  {
+    "sku": "SKU-007",
+    "name": "Minimalist analog watch",
+    "description": "Stainless steel mesh strap watch with scratch-resistant sapphire glass",
+    "price_paise": 349900,
+    "currency": "INR",
+    "stock": 18,
+    "max_qty_per_order": 2,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 15
+    }
+  },
+  {
+    "sku": "SKU-008",
+    "name": "Genuine leather bifold wallet",
+    "description": "RFID blocking tan brown genuine leather wallet with double currency slot",
+    "price_paise": 79900,
+    "currency": "INR",
+    "stock": 50,
+    "max_qty_per_order": 5,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 7
+    }
+  },
+  {
+    "sku": "SKU-009",
+    "name": "Ergonomic aluminum laptop stand",
+    "description": "Ventilated foldable desktop laptop elevator compatible with 10-17 inch notebooks",
+    "price_paise": 119900,
+    "currency": "INR",
+    "stock": 40,
+    "max_qty_per_order": 5,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 7
+    }
+  },
+  {
+    "sku": "SKU-010",
+    "name": "Insulated stainless steel water bottle",
+    "description": "Double-wall vacuum insulated 1000ml flask keeping beverages cold 24h / hot 12h",
+    "price_paise": 49900,
+    "currency": "INR",
+    "stock": 80,
+    "max_qty_per_order": 10,
+    "policies": {
+      "returnable": true,
+      "return_window_days": 7
+    }
+  }
+]

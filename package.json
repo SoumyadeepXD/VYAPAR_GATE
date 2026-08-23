@@ -1,0 +1,27 @@
+{
+  "name": "vyapar-gate",
+  "version": "1.0.0",
+  "description": "The gate every rupee walks through — a bounded, gated, auditable multi-agent system running local AI",
+  "type": "module",
+  "scripts": {
+    "dev:backend": ".venv/bin/uvicorn backend.main:app --reload --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build:frontend": "cd frontend && npm run build",
+    "build": "npm run build:frontend",
+    "start": ".venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8000",
+    "test": ".venv/bin/pytest backend/tests/ -v"
+  },
+  "keywords": [
+    "local-ai",
+    "agentic-commerce",
+    "razorpay",
+    "multi-agent",
+    "gatekeeper"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
